@@ -1715,5 +1715,245 @@ properties:
       Whohistologicalcl
     type: string
 
+  DateOfInpatientAdmission:
+    description: >
+      DateOfInpatientAdmission
+    type: integer
+
+  DateOfInpatientDischarge:
+    description: >
+      DateOfInpatientDischarge
+    type: integer
+
+  DateDX:
+    description: >
+      DateOfInpatientDischarge
+    type: integer
+
+  Mostdefinitivesurgdate:
+    description: >
+      Mostdefinitivesurgdate
+    type: integer
+
+  Mostdefinitivesurgfacdate:
+    description: >
+      Mostdefinitivesurgfacdate
+    type: integer
+
+  DateRadiationStarted:
+    description: >
+      DateRadiationStarted
+    type: integer
+
+  RadiationFacilityDate:
+    description: >
+      RadiationFacilityDate
+    type: integer
+
+  RadiationTherapyToCnsDate:
+    description: >
+      RadiationTherapyToCnsDate
+    type: integer
+
+  ChemotherapyDate:
+    description: >
+      ChemotherapyDate
+    type: integer
+
+  ChemotherapyFacDate:
+    description: >
+      ChemotherapyFacDate
+    type: integer
+
+  HormoneTherapyDate:
+    description: >
+      HormoneTherapyDate
+    type: integer
+
+  HormoneTherapyFacDate:
+    description: >
+      HormoneTherapyFacDate
+    type: integer
+
+  ImmunotherapyDate:
+    description: >
+      ImmunotherapyDate
+    type: integer
+
+  ImmunotherapyFacDate:
+    description: >
+      ImmunotherapyFacDate
+    type: integer
+
+  OtherTreatmentStartDate:
+    description: >
+      OtherTreatmentStartDate
+    type: integer
+
+  OtherTreatmentFacilityDate:
+    description: >
+      OtherTreatmentFacilityDate
+    type: integer
+
+  SurgicalDxstagingProcDate:
+    description: >
+      SurgicalDxstagingProcDate
+    type: integer
+
+  SurgDxstagingProcFacDate:
+    description: >
+      SurgDxstagingProcFacDate
+    type: integer
+
+  DateOfFirstRecurrence:
+    description: >
+      DateOfFirstRecurrence
+    type: integer
+
+  Datecasecompleted:
+    description: >
+      Datecasecompleted
+    type: integer
+
+  Reportingdate:
+    description: >
+      Reportingdate
+    type: integer
+
+  DateOfFirstRecurrence:
+    description: >
+      DateOfFirstRecurrence
+    type: integer
+
+  Psadate:
+    description: >
+      Psadate
+    type: integer
+
+  Dateofcancerconf:
+    description: >
+      Dateofcancerconf
+    type: integer
+
+  Dateofnotreatment:
+    description: >
+      Dateofnotreatment
+    type: integer
+
+  Scopeoflnsurgerydate:
+    description: >
+      Scopeoflnsurgerydate
+    type: integer
+
+  Scopeoflnsurgeryfacdate:
+    description: >
+      Scopeoflnsurgeryfacdate
+    type: integer
+
+  Surgprocothersitedate:
+    description: >
+      Surgprocothersitedate
+    type: integer
+
+  Surgprocothersitefacdate:
+    description: >
+      Surgprocothersitefacdate
+    type: integer
+
+  Hematransendcrnprocdate:
+    description: >
+      Hematransendcrnprocdate
+    type: integer
+
+  Dateoffirstcontact:
+    description: >
+      Dateoffirstcontact
+    type: integer
+
+  Dredate:
+    description: >
+      Dredate
+    type: integer
+
+  Datefirstsrgclprcdr:
+    description: >
+      Datefirstsrgclprcdr
+    type: integer
+
+  Dateofchestxray:
+    description: >
+      Dateofchestxray
+    type: integer
+
+  Dateofctscan:
+    description: >
+      Dateofctscan
+    type: integer
+
+  Dateofbronchoscopy:
+    description: >
+      Dateofbronchoscopy
+    type: integer
+
+  Dateofchangeinbowelhabits:
+    description: >
+      Dateofchangeinbowelhabits
+    type: integer
+
+  Dateofctofabdomenpelvis:
+    description: >
+      Dateofctofabdomenpelvis
+    type: integer
+
+  Dateofcolonoscopy:
+    description: >
+      Dateofcolonoscopy
+    type: integer
+
+  DateofconclusivedX:
+    description: >
+      DateofconclusivedX
+    type: integer
+
+  Dateofmultipletumors:
+    description: >
+      Dateofmultipletumors
+    type: integer
+
+  Datecaselastchanged:
+    description: >
+      Datecaselastchanged
+    type: integer
+
+  Treatmentguidelinedocdate:
+    description: >
+      Treatmentguidelinedocdate
+    type: integer
+
+  Datecaseinitiated:
+    description: >
+      Datecaseinitiated
+    type: integer
+
+  Cltnmdocumentationdate:
+    description: >
+      Cltnmdocumentationdate
+    type: integer
+
+  Dateradiationended:
+    description: >
+      Dateradiationended
+    type: integer
+
+  FirstCourseOfTreatmentDate:
+    description: >
+      FirstCourseOfTreatmentDate
+    type: integer
+
+  YearofDiagnosis:
+    description: >
+      YearofDiagnosis
+    type: integer
+
   cases:
     $ref: "_definitions.yaml#/to_one"
