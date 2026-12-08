@@ -1715,5 +1715,245 @@ properties:
       Whohistologicalcl
     type: string
 
+  DateOfInpatientAdmission:
+    description: >
+      DateOfInpatientAdmission
+    type: string
+
+  DateOfInpatientDischarge:
+    description: >
+      DateOfInpatientDischarge
+    type: string
+
+  DateDX:
+    description: >
+      DateOfInpatientDischarge
+    type: string
+
+  Mostdefinitivesurgdate:
+    description: >
+      Mostdefinitivesurgdate
+    type: string
+
+  Mostdefinitivesurgfacdate:
+    description: >
+      Mostdefinitivesurgfacdate
+    type: string
+
+  DateRadiationStarted:
+    description: >
+      DateRadiationStarted
+    type: string
+
+  RadiationFacilityDate:
+    description: >
+      RadiationFacilityDate
+    type: string
+
+  RadiationTherapyToCnsDate:
+    description: >
+      RadiationTherapyToCnsDate
+    type: string
+
+  ChemotherapyDate:
+    description: >
+      ChemotherapyDate
+    type: string
+
+  ChemotherapyFacDate:
+    description: >
+      ChemotherapyFacDate
+    type: string
+
+  HormoneTherapyDate:
+    description: >
+      HormoneTherapyDate
+    type: string
+
+  HormoneTherapyFacDate:
+    description: >
+      HormoneTherapyFacDate
+    type: string
+
+  ImmunotherapyDate:
+    description: >
+      ImmunotherapyDate
+    type: string
+
+  ImmunotherapyFacDate:
+    description: >
+      ImmunotherapyFacDate
+    type: string
+
+  OtherTreatmentStartDate:
+    description: >
+      OtherTreatmentStartDate
+    type: string
+
+  OtherTreatmentFacilityDate:
+    description: >
+      OtherTreatmentFacilityDate
+    type: string
+
+  SurgicalDxstagingProcDate:
+    description: >
+      SurgicalDxstagingProcDate
+    type: string
+
+  SurgDxstagingProcFacDate:
+    description: >
+      SurgDxstagingProcFacDate
+    type: string
+
+  DateOfFirstRecurrence:
+    description: >
+      DateOfFirstRecurrence
+    type: string
+
+  Datecasecompleted:
+    description: >
+      Datecasecompleted
+    type: string
+
+  Reportingdate:
+    description: >
+      Reportingdate
+    type: string
+
+  DateOfFirstRecurrence:
+    description: >
+      DateOfFirstRecurrence
+    type: string
+
+  Psadate:
+    description: >
+      Psadate
+    type: string
+
+  Dateofcancerconf:
+    description: >
+      Dateofcancerconf
+    type: string
+
+  Dateofnotreatment:
+    description: >
+      Dateofnotreatment
+    type: string
+
+  Scopeoflnsurgerydate:
+    description: >
+      Scopeoflnsurgerydate
+    type: string
+
+  Scopeoflnsurgeryfacdate:
+    description: >
+      Scopeoflnsurgeryfacdate
+    type: string
+
+  Surgprocothersitedate:
+    description: >
+      Surgprocothersitedate
+    type: string
+
+  Surgprocothersitefacdate:
+    description: >
+      Surgprocothersitefacdate
+    type: string
+
+  Hematransendcrnprocdate:
+    description: >
+      Hematransendcrnprocdate
+    type: string
+
+  Dateoffirstcontact:
+    description: >
+      Dateoffirstcontact
+    type: string
+
+  Dredate:
+    description: >
+      Dredate
+    type: string
+
+  Datefirstsrgclprcdr:
+    description: >
+      Datefirstsrgclprcdr
+    type: string
+
+  Dateofchestxray:
+    description: >
+      Dateofchestxray
+    type: string
+
+  Dateofctscan:
+    description: >
+      Dateofctscan
+    type: string
+
+  Dateofbronchoscopy:
+    description: >
+      Dateofbronchoscopy
+    type: string
+
+  Dateofchangeinbowelhabits:
+    description: >
+      Dateofchangeinbowelhabits
+    type: string
+
+  Dateofctofabdomenpelvis:
+    description: >
+      Dateofctofabdomenpelvis
+    type: string
+
+  Dateofcolonoscopy:
+    description: >
+      Dateofcolonoscopy
+    type: string
+
+  DateofconclusivedX:
+    description: >
+      DateofconclusivedX
+    type: string
+
+  Dateofmultipletumors:
+    description: >
+      Dateofmultipletumors
+    type: string
+
+  Datecaselastchanged:
+    description: >
+      Datecaselastchanged
+    type: string
+
+  Treatmentguidelinedocdate:
+    description: >
+      Treatmentguidelinedocdate
+    type: string
+
+  Datecaseinitiated:
+    description: >
+      Datecaseinitiated
+    type: string
+
+  Cltnmdocumentationdate:
+    description: >
+      Cltnmdocumentationdate
+    type: string
+
+  Dateradiationended:
+    description: >
+      Dateradiationended
+    type: string
+
+  FirstCourseOfTreatmentDate:
+    description: >
+      FirstCourseOfTreatmentDate
+    type: string
+
+  YearofDiagnosis:
+    description: >
+      YearofDiagnosis
+    type: integer
+
   cases:
     $ref: "_definitions.yaml#/to_one"
