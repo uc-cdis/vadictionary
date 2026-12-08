@@ -1718,237 +1718,237 @@ properties:
   DateOfInpatientAdmission:
     description: >
       DateOfInpatientAdmission
-    type: integer
+    type: string
 
   DateOfInpatientDischarge:
     description: >
       DateOfInpatientDischarge
-    type: integer
+    type: string
 
   DateDX:
     description: >
       DateOfInpatientDischarge
-    type: integer
+    type: string
 
   Mostdefinitivesurgdate:
     description: >
       Mostdefinitivesurgdate
-    type: integer
+    type: string
 
   Mostdefinitivesurgfacdate:
     description: >
       Mostdefinitivesurgfacdate
-    type: integer
+    type: string
 
   DateRadiationStarted:
     description: >
       DateRadiationStarted
-    type: integer
+    type: string
 
   RadiationFacilityDate:
     description: >
       RadiationFacilityDate
-    type: integer
+    type: string
 
   RadiationTherapyToCnsDate:
     description: >
       RadiationTherapyToCnsDate
-    type: integer
+    type: string
 
   ChemotherapyDate:
     description: >
       ChemotherapyDate
-    type: integer
+    type: string
 
   ChemotherapyFacDate:
     description: >
       ChemotherapyFacDate
-    type: integer
+    type: string
 
   HormoneTherapyDate:
     description: >
       HormoneTherapyDate
-    type: integer
+    type: string
 
   HormoneTherapyFacDate:
     description: >
       HormoneTherapyFacDate
-    type: integer
+    type: string
 
   ImmunotherapyDate:
     description: >
       ImmunotherapyDate
-    type: integer
+    type: string
 
   ImmunotherapyFacDate:
     description: >
       ImmunotherapyFacDate
-    type: integer
+    type: string
 
   OtherTreatmentStartDate:
     description: >
       OtherTreatmentStartDate
-    type: integer
+    type: string
 
   OtherTreatmentFacilityDate:
     description: >
       OtherTreatmentFacilityDate
-    type: integer
+    type: string
 
   SurgicalDxstagingProcDate:
     description: >
       SurgicalDxstagingProcDate
-    type: integer
+    type: string
 
   SurgDxstagingProcFacDate:
     description: >
       SurgDxstagingProcFacDate
-    type: integer
+    type: string
 
   DateOfFirstRecurrence:
     description: >
       DateOfFirstRecurrence
-    type: integer
+    type: string
 
   Datecasecompleted:
     description: >
       Datecasecompleted
-    type: integer
+    type: string
 
   Reportingdate:
     description: >
       Reportingdate
-    type: integer
+    type: string
 
   DateOfFirstRecurrence:
     description: >
       DateOfFirstRecurrence
-    type: integer
+    type: string
 
   Psadate:
     description: >
       Psadate
-    type: integer
+    type: string
 
   Dateofcancerconf:
     description: >
       Dateofcancerconf
-    type: integer
+    type: string
 
   Dateofnotreatment:
     description: >
       Dateofnotreatment
-    type: integer
+    type: string
 
   Scopeoflnsurgerydate:
     description: >
       Scopeoflnsurgerydate
-    type: integer
+    type: string
 
   Scopeoflnsurgeryfacdate:
     description: >
       Scopeoflnsurgeryfacdate
-    type: integer
+    type: string
 
   Surgprocothersitedate:
     description: >
       Surgprocothersitedate
-    type: integer
+    type: string
 
   Surgprocothersitefacdate:
     description: >
       Surgprocothersitefacdate
-    type: integer
+    type: string
 
   Hematransendcrnprocdate:
     description: >
       Hematransendcrnprocdate
-    type: integer
+    type: string
 
   Dateoffirstcontact:
     description: >
       Dateoffirstcontact
-    type: integer
+    type: string
 
   Dredate:
     description: >
       Dredate
-    type: integer
+    type: string
 
   Datefirstsrgclprcdr:
     description: >
       Datefirstsrgclprcdr
-    type: integer
+    type: string
 
   Dateofchestxray:
     description: >
       Dateofchestxray
-    type: integer
+    type: string
 
   Dateofctscan:
     description: >
       Dateofctscan
-    type: integer
+    type: string
 
   Dateofbronchoscopy:
     description: >
       Dateofbronchoscopy
-    type: integer
+    type: string
 
   Dateofchangeinbowelhabits:
     description: >
       Dateofchangeinbowelhabits
-    type: integer
+    type: string
 
   Dateofctofabdomenpelvis:
     description: >
       Dateofctofabdomenpelvis
-    type: integer
+    type: string
 
   Dateofcolonoscopy:
     description: >
       Dateofcolonoscopy
-    type: integer
+    type: string
 
   DateofconclusivedX:
     description: >
       DateofconclusivedX
-    type: integer
+    type: string
 
   Dateofmultipletumors:
     description: >
       Dateofmultipletumors
-    type: integer
+    type: string
 
   Datecaselastchanged:
     description: >
       Datecaselastchanged
-    type: integer
+    type: string
 
   Treatmentguidelinedocdate:
     description: >
       Treatmentguidelinedocdate
-    type: integer
+    type: string
 
   Datecaseinitiated:
     description: >
       Datecaseinitiated
-    type: integer
+    type: string
 
   Cltnmdocumentationdate:
     description: >
       Cltnmdocumentationdate
-    type: integer
+    type: string
 
   Dateradiationended:
     description: >
       Dateradiationended
-    type: integer
+    type: string
 
   FirstCourseOfTreatmentDate:
     description: >
       FirstCourseOfTreatmentDate
-    type: integer
+    type: string
 
   YearofDiagnosis:
     description: >
