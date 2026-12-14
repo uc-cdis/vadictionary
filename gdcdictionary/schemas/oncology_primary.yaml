@@ -295,351 +295,6 @@ properties:
       Ctscanofneckthyroid
     type: string
 
-  DaysFromAnchorDateToChemotherapyDate:
-    description: >
-      DaysFromAnchorDateToChemotherapyDate
-    type: integer
-
-  DaysFromAnchorDateToChemotherapyFacDate:
-    description: >
-      DaysFromAnchorDateToChemotherapyFacDate
-    type: integer
-
-  DaysFromAnchorDateToCltnmdocumentationdate:
-    description: >
-      DaysFromAnchorDateToCltnmdocumentationdate
-    type: integer
-
-  DaysFromAnchorDateToDateadtinitiated:
-    description: >
-      DaysFromAnchorDateToDateadtinitiated
-    type: integer
-
-  DaysFromAnchorDateToDatecasecompleted:
-    description: >
-      DaysFromAnchorDateToDatecasecompleted
-    type: integer
-
-  DaysFromAnchorDateToDatecaseinitiated:
-    description: >
-      DaysFromAnchorDateToDatecaseinitiated
-    type: integer
-
-  DaysFromAnchorDateToDatecaselastchanged:
-    description: >
-      DaysFromAnchorDateToDatecaselastchanged
-    type: integer
-
-  DaysFromAnchorDateToDatechmthrpyrcmmndd:
-    description: >
-      DaysFromAnchorDateToDatechmthrpyrcmmndd
-    type: integer
-
-  DaysFromAnchorDateToDatefirstsrgclprcdr:
-    description: >
-      DaysFromAnchorDateToDatefirstsrgclprcdr
-    type: integer
-
-  DaysFromAnchorDateToDatehospicecareinitiated:
-    description: >
-      DaysFromAnchorDateToDatehospicecareinitiated
-    type: integer
-
-  DaysFromAnchorDateToDatehspccnsltcmpltd:
-    description: >
-      DaysFromAnchorDateToDatehspccnsltcmpltd
-    type: integer
-
-  DaysFromAnchorDateToDatehspccnsltinttd:
-    description: >
-      DaysFromAnchorDateToDatehspccnsltinttd
-    type: integer
-
-  DaysFromAnchorDateToDateof1stPositiveBiopsy:
-    description: >
-      DaysFromAnchorDateToDateof1stPositiveBiopsy
-    type: integer
-
-  DaysFromAnchorDateToDateofbariumenema:
-    description: >
-      DaysFromAnchorDateToDateofbariumenema
-    type: integer
-
-  DaysFromAnchorDateToDateofbloodinsputumperpt:
-    description: >
-      DaysFromAnchorDateToDateofbloodinsputumperpt
-    type: integer
-
-  DaysFromAnchorDateToDateofbronchoscopy:
-    description: >
-      DaysFromAnchorDateToDateofbronchoscopy
-    type: integer
-
-  DaysFromAnchorDateToDateofcancerconf:
-    description: >
-      DaysFromAnchorDateToDateofcancerconf
-    type: integer
-
-  DaysFromAnchorDateToDateofchangeinbowelhabits:
-    description: >
-      DaysFromAnchorDateToDateofchangeinbowelhabits
-    type: integer
-
-  DaysFromAnchorDateToDateofchestXray:
-    description: >
-      DaysFromAnchorDateToDateofchestXray
-    type: integer
-
-  DaysFromAnchorDateToDateofColonoscopy:
-    description: >
-      DaysFromAnchorDateToDateofColonoscopy
-    type: integer
-
-  DaysFromAnchorDateToDateofconclusivedX:
-    description: >
-      DaysFromAnchorDateToDateofconclusivedX
-    type: integer
-
-  DaysFromAnchorDateToDateofctofabdomenpelvis:
-    description: >
-      DaysFromAnchorDateToDateofctofabdomenpelvis
-    type: integer
-
-  DaysFromAnchorDateToDateofctscan:
-    description: >
-      DaysFromAnchorDateToDateofctscan
-    type: integer
-
-  DaysFromAnchorDateToDateofdyspnea:
-    description: >
-      DaysFromAnchorDateToDateofdyspnea
-    type: integer
-
-  DaysFromAnchorDateToDateoffever:
-    description: >
-      DaysFromAnchorDateToDateoffever
-    type: integer
-
-  DaysFromAnchorDateToDateoffirstcontact:
-    description: >
-      DaysFromAnchorDateToDateoffirstcontact
-    type: integer
-
-  DaysFromAnchorDateToDateOfFirstRecurrence:
-    description: >
-      DaysFromAnchorDateToDateOfFirstRecurrence
-    type: integer
-
-  DaysFromAnchorDateToDateoffirstsymptoms:
-    description: >
-      DaysFromAnchorDateToDateoffirstsymptoms
-    type: integer
-
-  DaysFromAnchorDateToDateoffobt:
-    description: >
-      DaysFromAnchorDateToDateoffobt
-    type: integer
-
-  DaysFromAnchorDateToDateofincreasedcough:
-    description: >
-      DaysFromAnchorDateToDateofincreasedcough
-    type: integer
-
-  DaysFromAnchorDateToDateofmediastinoscopy:
-    description: >
-      DaysFromAnchorDateToDateofmediastinoscopy
-    type: integer
-
-  DaysFromAnchorDateToDateofmultipletumors:
-    description: >
-      DaysFromAnchorDateToDateofmultipletumors
-    type: integer
-
-  DaysFromAnchorDateToDateofnightsweats:
-    description: >
-      DaysFromAnchorDateToDateofnightsweats
-    type: integer
-
-  DaysFromAnchorDateToDateofnotreatment:
-    description: >
-      DaysFromAnchorDateToDateofnotreatment
-    type: integer
-
-  DaysFromAnchorDateToDateofPetscan:
-    description: >
-      DaysFromAnchorDateToDateofPetscan
-    type: integer
-
-  DaysFromAnchorDateToDateofsigmoidoscopy:
-    description: >
-      DaysFromAnchorDateToDateofsigmoidoscopy
-    type: integer
-
-  DaysFromAnchorDateToDateofsurgeryconsult:
-    description: >
-      DaysFromAnchorDateToDateofsurgeryconsult
-    type: integer
-
-  DaysFromAnchorDateToDateonclgycnsltordrd:
-    description: >
-      DaysFromAnchorDateToDateonclgycnsltordrd
-    type: integer
-
-  DaysFromAnchorDateToDateoncologyconsultdone:
-    description: >
-      DaysFromAnchorDateToDateoncologyconsultdone
-    type: integer
-
-  DaysFromAnchorDateToDateradiationended:
-    description: >
-      DaysFromAnchorDateToDateradiationended
-    type: integer
-
-  DaysFromAnchorDateToDatestartofworkupordered:
-    description: >
-      DaysFromAnchorDateToDatestartofworkupordered
-    type: integer
-
-  DaysFromAnchorDateToDateworkupstarted:
-    description: >
-      DaysFromAnchorDateToDateworkupstarted
-    type: integer
-
-  DaysFromAnchorDateToDiagnosisDate:
-    description: >
-      DaysFromAnchorDateToDiagnosisDate
-    type: integer
-
-  DaysFromAnchorDateToDredate:
-    description: >
-      DaysFromAnchorDateToDredate
-    type: integer
-
-  DaysFromAnchorDateToFirstCourseOfTreatmentDate:
-    description: >
-      DaysFromAnchorDateToFirstCourseOfTreatmentDate
-    type: integer
-
-  DaysFromAnchorDateToHematransendcrnprocdate:
-    description: >
-      DaysFromAnchorDateToHematransendcrnprocdate
-    type: integer
-
-  DaysFromAnchorDateToHormoneTherapyDate:
-    description: >
-      DaysFromAnchorDateToHormoneTherapyDate
-    type: integer
-
-  DaysFromAnchorDateToHormoneTherapyFacDate:
-    description: >
-      DaysFromAnchorDateToHormoneTherapyFacDate
-    type: integer
-
-  DaysFromAnchorDateToImmunotherapyDate:
-    description: >
-      DaysFromAnchorDateToImmunotherapyDate
-    type: integer
-
-  DaysFromAnchorDateToImmunotherapyFacDate:
-    description: >
-      DaysFromAnchorDateToImmunotherapyFacDate
-    type: integer
-
-  DaysFromAnchorDateToInpatientAdmissionDate:
-    description: >
-      DaysFromAnchorDateToInpatientAdmissionDate
-    type: integer
-
-  DaysFromAnchorDateToInpatientDischargeDate:
-    description: >
-      DaysFromAnchorDateToInpatientDischargeDate
-    type: integer
-
-  DaysFromAnchorDateToMostdefinitivesurgDate:
-    description: >
-      DaysFromAnchorDateToMostdefinitivesurgDate
-    type: integer
-
-  DaysFromAnchorDateToMostdefinitivesurgfacDate:
-    description: >
-      DaysFromAnchorDateToMostdefinitivesurgfacDate
-    type: integer
-
-  DaysFromAnchorDateToOtherTreatmentFacilityDate:
-    description: >
-      DaysFromAnchorDateToOtherTreatmentFacilityDate
-    type: integer
-
-  DaysFromAnchorDateToOtherTreatmentStartDate:
-    description: >
-      DaysFromAnchorDateToOtherTreatmentStartDate
-    type: integer
-
-  DaysFromAnchorDateToPsadate:
-    description: >
-      DaysFromAnchorDateToPsadate
-    type: integer
-
-  DaysFromAnchorDateToRadiationauxiliarydate:
-    description: >
-      DaysFromAnchorDateToRadiationauxiliarydate
-    type: integer
-
-  DaysFromAnchorDateToRadiationFacilityDate:
-    description: >
-      DaysFromAnchorDateToRadiationFacilityDate
-    type: integer
-
-  DaysFromAnchorDateToRadiationStartDate:
-    description: >
-      DaysFromAnchorDateToRadiationStartDate
-    type: integer
-
-  DaysFromAnchorDateToRadiationTherapyToCnsDate:
-    description: >
-      DaysFromAnchorDateToRadiationTherapyToCnsDate
-    type: integer
-
-  DaysFromAnchorDateToReportingdate:
-    description: >
-      DaysFromAnchorDateToReportingdate
-    type: integer
-
-  DaysFromAnchorDateToScopeoflnsurgerydate:
-    description: >
-      DaysFromAnchorDateToScopeoflnsurgerydate
-    type: integer
-
-  DaysFromAnchorDateToScopeoflnsurgeryfacdate:
-    description: >
-      DaysFromAnchorDateToScopeoflnsurgeryfacdate
-    type: integer
-
-  DaysFromAnchorDateToSurgDxstagingProcFacDate:
-    description: >
-      DaysFromAnchorDateToSurgDxstagingProcFacDate
-    type: integer
-
-  DaysFromAnchorDateToSurgicalDxstagingProcDate:
-    description: >
-      DaysFromAnchorDateToSurgicalDxstagingProcDate
-    type: integer
-
-  DaysFromAnchorDateToSurgprocothersitedate:
-    description: >
-      DaysFromAnchorDateToSurgprocothersitedate
-    type: integer
-
-  DaysFromAnchorDateToSurgprocothersitefacdate:
-    description: >
-      DaysFromAnchorDateToSurgprocothersitefacdate
-    type: integer
-
-  DaysFromAnchorDateToTreatmentguidelinedocdate:
-    description: >
-      DaysFromAnchorDateToTreatmentguidelinedocdate
-    type: integer
-
   Depthoftumor:
     description: >
       Depthoftumor
@@ -1714,6 +1369,246 @@ properties:
     description: >
       Whohistologicalcl
     type: string
+
+  DateOfInpatientAdmission:
+    description: >
+      DateOfInpatientAdmission
+    type: string
+
+  DateOfInpatientDischarge:
+    description: >
+      DateOfInpatientDischarge
+    type: string
+
+  DateDX:
+    description: >
+      DateOfInpatientDischarge
+    type: string
+
+  Mostdefinitivesurgdate:
+    description: >
+      Mostdefinitivesurgdate
+    type: string
+
+  Mostdefinitivesurgfacdate:
+    description: >
+      Mostdefinitivesurgfacdate
+    type: string
+
+  DateRadiationStarted:
+    description: >
+      DateRadiationStarted
+    type: string
+
+  RadiationFacilityDate:
+    description: >
+      RadiationFacilityDate
+    type: string
+
+  RadiationTherapyToCnsDate:
+    description: >
+      RadiationTherapyToCnsDate
+    type: string
+
+  ChemotherapyDate:
+    description: >
+      ChemotherapyDate
+    type: string
+
+  ChemotherapyFacDate:
+    description: >
+      ChemotherapyFacDate
+    type: string
+
+  HormoneTherapyDate:
+    description: >
+      HormoneTherapyDate
+    type: string
+
+  HormoneTherapyFacDate:
+    description: >
+      HormoneTherapyFacDate
+    type: string
+
+  ImmunotherapyDate:
+    description: >
+      ImmunotherapyDate
+    type: string
+
+  ImmunotherapyFacDate:
+    description: >
+      ImmunotherapyFacDate
+    type: string
+
+  OtherTreatmentStartDate:
+    description: >
+      OtherTreatmentStartDate
+    type: string
+
+  OtherTreatmentFacilityDate:
+    description: >
+      OtherTreatmentFacilityDate
+    type: string
+
+  SurgicalDxstagingProcDate:
+    description: >
+      SurgicalDxstagingProcDate
+    type: string
+
+  SurgDxstagingProcFacDate:
+    description: >
+      SurgDxstagingProcFacDate
+    type: string
+
+  DateOfFirstRecurrence:
+    description: >
+      DateOfFirstRecurrence
+    type: string
+
+  Datecasecompleted:
+    description: >
+      Datecasecompleted
+    type: string
+
+  Reportingdate:
+    description: >
+      Reportingdate
+    type: string
+
+  DateOfFirstRecurrence:
+    description: >
+      DateOfFirstRecurrence
+    type: string
+
+  Psadate:
+    description: >
+      Psadate
+    type: string
+
+  Dateofcancerconf:
+    description: >
+      Dateofcancerconf
+    type: string
+
+  Dateofnotreatment:
+    description: >
+      Dateofnotreatment
+    type: string
+
+  Scopeoflnsurgerydate:
+    description: >
+      Scopeoflnsurgerydate
+    type: string
+
+  Scopeoflnsurgeryfacdate:
+    description: >
+      Scopeoflnsurgeryfacdate
+    type: string
+
+  Surgprocothersitedate:
+    description: >
+      Surgprocothersitedate
+    type: string
+
+  Surgprocothersitefacdate:
+    description: >
+      Surgprocothersitefacdate
+    type: string
+
+  Hematransendcrnprocdate:
+    description: >
+      Hematransendcrnprocdate
+    type: string
+
+  Dateoffirstcontact:
+    description: >
+      Dateoffirstcontact
+    type: string
+
+  Dredate:
+    description: >
+      Dredate
+    type: string
+
+  Datefirstsrgclprcdr:
+    description: >
+      Datefirstsrgclprcdr
+    type: string
+
+  Dateofchestxray:
+    description: >
+      Dateofchestxray
+    type: string
+
+  Dateofctscan:
+    description: >
+      Dateofctscan
+    type: string
+
+  Dateofbronchoscopy:
+    description: >
+      Dateofbronchoscopy
+    type: string
+
+  Dateofchangeinbowelhabits:
+    description: >
+      Dateofchangeinbowelhabits
+    type: string
+
+  Dateofctofabdomenpelvis:
+    description: >
+      Dateofctofabdomenpelvis
+    type: string
+
+  Dateofcolonoscopy:
+    description: >
+      Dateofcolonoscopy
+    type: string
+
+  DateofconclusivedX:
+    description: >
+      DateofconclusivedX
+    type: string
+
+  Dateofmultipletumors:
+    description: >
+      Dateofmultipletumors
+    type: string
+
+  Datecaselastchanged:
+    description: >
+      Datecaselastchanged
+    type: string
+
+  Treatmentguidelinedocdate:
+    description: >
+      Treatmentguidelinedocdate
+    type: string
+
+  Datecaseinitiated:
+    description: >
+      Datecaseinitiated
+    type: string
+
+  Cltnmdocumentationdate:
+    description: >
+      Cltnmdocumentationdate
+    type: string
+
+  Dateradiationended:
+    description: >
+      Dateradiationended
+    type: string
+
+  FirstCourseOfTreatmentDate:
+    description: >
+      FirstCourseOfTreatmentDate
+    type: string
+
+  YearofDiagnosis:
+    description: >
+      YearofDiagnosis
+    type: integer
 
   cases:
     $ref: "_definitions.yaml#/to_one"
